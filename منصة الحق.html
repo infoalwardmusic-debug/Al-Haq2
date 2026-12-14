@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منصة الحق</title>
+<meta name="claude:search" content="Website for Al-Haq Platform, an online legal consultation service for clients worldwide, in Arabic, English and Russian. Visitors pick a language, browse services, use a situation guide and send a consultation request by email or Telegram. Black and gold design with the platform's kufic logo; a law firm landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0907;--bg2:#13110d;--card:#1a1712;--ink:#f3ecdc;--mute:#b6ab94;--gold:#d8b25a;--gold2:#f3d98f;--line:#3a3222;--g:linear-gradient(135deg,#a8802f,#f3d98f 45%,#c4953d 70%,#8a6524)}
+:root[data-theme=light]{color-scheme:light;--bg:#faf6ec;--bg2:#f2ead6;--card:#fff;--ink:#1a160f;--mute:#5d5340;--gold:#9a7220;--gold2:#7a5810;--line:#e3d6b6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Cairo,Inter,system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body,html[lang=ru] body{font-family:Inter,Cairo,system-ui,sans-serif;font-size:16px}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-family:"Reem Kufi",Cairo,Inter,sans-serif;font-weight:700}
+html[lang=en] :is(h1,h2,h3),html[lang=ru] :is(h1,h2,h3){font-family:Inter,sans-serif;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,42px)}
+a{color:var(--gold2)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid var(--gold);color:var(--gold2);background:transparent}
+.btn.p{background:var(--g);color:#1a1206;border:0}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+section{padding:clamp(56px,8vw,96px) 0}
+.lead{color:var(--mute);max-width:62ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 20px "Reem Kufi",Cairo,sans-serif}
+.brand img{width:40px;height:40px;object-fit:contain}
+nav.m{display:flex;gap:22px;margin-inline-start:auto}
+nav.m a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav.m a:hover{color:var(--gold2)}
+.langs{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.langs button{font:600 13px Inter,sans-serif;background:none;border:0;color:var(--mute);min-width:40px;min-height:36px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--g);color:#1a1206}
+@media(max-width:900px){nav.m{display:none}.langs{margin-inline-start:auto}header .btn{display:none}}
+</style>
+<header><div class="w">
+  <a class="brand" href="#top"><img id="lg1" alt=""><span data-i="name">منصة الحق</span></a>
+  <nav class="m">
+    <a href="#services" data-i="n1">الخدمات</a><a href="#guide" data-i="n2">دليلك</a><a href="#how" data-i="n3">كيف نعمل</a><a href="#faq" data-i="n4">أسئلة شائعة</a><a href="#contact" data-i="n5">تواصل</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-l="ar" aria-pressed="true">AR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="ru" aria-pressed="false">RU</button>
+  </div>
+  <a class="btn p" href="#contact" data-i="cta">احجز استشارة</a>
+</div></header>
+
+<style>
+.hero{position:relative;padding:clamp(40px,6vw,80px) 0;background:radial-gradient(70% 90% at 20% 40%,#3a2b0c55,transparent 70%),var(--bg);border-bottom:1px solid var(--line);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,58px);background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:clamp(17px,1.8vw,20px);color:var(--mute);max-width:56ch}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.pills li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.seal{position:relative;justify-self:center;width:min(100%,460px);aspect-ratio:1}
+.seal img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;filter:drop-shadow(0 20px 50px #d8b25a40)}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 80s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+:root[data-theme=light] .hero{background:#0d0b08;color:#f3ecdc}
+:root[data-theme=light] .hero p,:root[data-theme=light] .hero .pills li{color:#c9bea6}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.seal{width:min(80%,340px);order:-1}}
+</style>
+<div class="hero" id="top"><div class="w">
+  <div>
+    <h1 data-i="h1">استشارات قانونية موثوقة، أينما كنت في العالم</h1>
+    <p data-i="hp">منصة الحق تقدّم استشارات قانونية عن بُعد للأفراد والشركات بالعربية والإنجليزية والروسية. نراجع مستنداتك، ونشرح لك موقفك القانوني بوضوح، ونرسم معك الخطوات التالية.</p>
+    <div class="row">
+      <a class="btn p" href="#contact" data-i="cta">احجز استشارة</a>
+      <a class="btn" href="https://t.me/AlHaqPlatform" target="_blank" rel="noopener" data-i="tg">قناة تلجرام</a>
+    </div>
+    <ul class="pills"><li data-i="p1">العربية · English · Русский</li><li data-i="p2">عن بُعد لكل الدول</li><li data-i="p3">سرية تامة</li></ul>
+  </div>
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs><circle cx="100" cy="100" r="98" fill="none" stroke="#d8b25a55"/><text font-size="8.4" fill="#d8b25a" letter-spacing="3" font-family="Inter"><textPath href="#c">AL-HAQ PLATFORM · LEGAL CONSULTATIONS · ПРАВОВЫЕ КОНСУЛЬТАЦИИ · </textPath></text></svg>
+    <img id="lg2" alt="منصة الحق">
+  </div>
+</div></div>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px;margin-top:36px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:border-color .2s,transform .2s}
+.svc article:hover{border-color:var(--gold);transform:translateY(-3px)}
+.svc svg{width:38px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.6;margin-bottom:12px}
+.svc h3{font-size:20px}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section id="services"><div class="w">
+  <h2 data-i="sh">خدماتنا</h2>
+  <p class="lead" data-i="sl">نغطي القضايا الأكثر شيوعًا للأفراد والشركات عبر الحدود. إن لم تجد حالتك هنا، راسلنا وسنخبرك إن كنا نستطيع المساعدة.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+#guide{background:var(--bg2);border-block:1px solid var(--line)}
+.gd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;margin-top:30px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opts button{font:inherit;font-weight:600;text-align:start;min-height:56px;padding:12px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:12px}
+.opts button::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--gold);flex:none}
+.opts button[aria-pressed=true]{border-color:var(--gold)}
+.opts button[aria-pressed=true]::before{background:var(--gold)}
+.res{background:var(--card);border:1px solid var(--gold);border-radius:20px;padding:28px}
+.res h3{font-size:24px;color:var(--gold2)}
+.res h4{margin:18px 0 6px;font-size:15px;color:var(--mute);font-weight:600}
+.res ul{margin:0;padding-inline-start:20px}
+.res li{margin:4px 0}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:820px){.gd{grid-template-columns:1fr}}
+</style>
+<section id="guide"><div class="w">
+  <h2 data-i="gh">دليلك القانوني</h2>
+  <p class="lead" data-i="gl">اختر الوضع الأقرب لحالتك لترى ما الذي نراجعه عادةً، وما المستندات التي تُجهّزها قبل الاستشارة.</p>
+  <div class="gd">
+    <div class="opts" id="opts"></div>
+    <div class="res" id="res" aria-live="polite"></div>
+  </div>
+  <p class="note" data-i="gn">معلومات عامة للتوجيه فقط، وليست استشارة قانونية. القوانين تختلف من دولة لأخرى.</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.steps div{position:relative;padding:0 18px 0 0;border-inline-start:2px solid var(--line);padding-inline-start:20px}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--g);color:#1a1206;font:700 18px Inter,sans-serif;margin-bottom:14px}
+.steps h3{font-size:19px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:32px}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section id="how"><div class="w">
+  <h2 data-i="hh">كيف نعمل</h2>
+  <p class="lead" data-i="hl">التواصل كله يتم كتابيًا عبر البريد الإلكتروني أو تلجرام، فيبقى لديك سجل واضح لكل ما قيل.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+#faq{background:var(--bg2);border-block:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--mute);max-width:75ch}
+</style>
+<section id="faq"><div class="w">
+  <h2 data-i="fh">أسئلة شائعة</h2>
+  <div id="faqs" style="margin-top:24px;max-width:900px"></div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;margin-top:30px}
+.chan{display:flex;flex-direction:column;gap:14px}
+.chan a{display:flex;align-items:center;gap:16px;padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.chan a:hover{border-color:var(--gold)}
+.chan svg{width:44px;height:44px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.6}
+.chan b{display:block;font-size:14px;color:var(--mute);font-weight:600}
+.chan span{font:700 19px Inter,sans-serif;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--mute)}
+label.f{grid-column:1/-1}
+input,select,textarea{font:16px Cairo,Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:46px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.fa{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#out{grid-column:1/-1;display:none;border:1px dashed var(--gold);border-radius:14px;padding:16px;font-size:15px}
+#out pre{white-space:pre-wrap;margin:10px 0;font:14px/1.6 Cairo,Inter,sans-serif;color:var(--ink);background:var(--bg);padding:12px;border-radius:10px;max-height:240px;overflow:auto}
+@media(max-width:820px){.ct{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="w">
+  <h2 data-i="ch">احجز استشارتك</h2>
+  <p class="lead" data-i="cl">اكتب لنا بإيجاز عن حالتك، وسنرد عليك بالخطوات والتكلفة قبل البدء. نرد على جميع الرسائل بالعربية أو الإنجليزية أو الروسية.</p>
+  <div class="ct">
+    <div class="chan">
+      <a href="mailto:info@alhaq.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b data-i="em">البريد التجاري</b><span>info@alhaq.com</span></div></a>
+      <a href="https://t.me/AlHaqPlatform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4 2-15Z"/><path d="m9 13 8-6"/></svg><div><b data-i="tg">قناة تلجرام</b><span>@AlHaqPlatform</span></div></a>
+    </div>
+    <form id="fm" novalidate>
+      <label><span data-i="fn">الاسم</span><input id="f1" required autocomplete="name"></label>
+      <label><span data-i="fc">الدولة</span><input id="f2" autocomplete="country-name"></label>
+      <label><span data-i="fe">بريدك الإلكتروني أو يوزر تلجرام</span><input id="f3" required></label>
+      <label><span data-i="fs">نوع الاستشارة</span><select id="f4"></select></label>
+      <label class="f"><span data-i="fd">صف حالتك باختصار</span><textarea id="f5" required></textarea></label>
+      <div class="fa"><button class="btn p" type="submit" data-i="fb">تجهيز الرسالة</button><span id="err" style="color:#e88;font-size:14px"></span></div>
+      <div id="out">
+        <div data-i="o1">رسالتك جاهزة. أرسلها إلى info@alhaq.com أو إلى تلجرام @AlHaqPlatform.</div>
+        <pre id="msg"></pre>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button class="btn p" type="button" id="cp" data-i="o2">نسخ الرسالة</button>
+          <a class="btn" id="ml" data-i="o3">فتح البريد</a>
+          <a class="btn" href="https://t.me/AlHaqPlatform" target="_blank" rel="noopener" data-i="tg">قناة تلجرام</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:36px 0;background:var(--bg2);font-size:14px;color:var(--mute)}
+footer .w{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer .brand img{width:52px;height:52px}
+</style>
+<footer><div class="w">
+  <a class="brand" href="#top"><img id="lg3" alt=""><span data-i="name">منصة الحق</span></a>
+  <div style="direction:ltr">info@alhaq.com · <a href="https://t.me/AlHaqPlatform" target="_blank" rel="noopener">@AlHaqPlatform</a></div>
+  <div>© <span id="yr"></span> <span data-i="name">منصة الحق</span> · <span data-i="rights">جميع الحقوق محفوظة</span></div>
+</div></footer>
+
+<script>
+{
+const LOGO="data:image/webp;base64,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";
+for(const id of["lg1","lg2","lg3"])document.getElementById(id).src=LOGO;
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+const T={
+ar:{name:"منصة الحق",n1:"الخدمات",n2:"دليلك",n3:"كيف نعمل",n4:"أسئلة شائعة",n5:"تواصل",cta:"احجز استشارة",tg:"قناة تلجرام",
+h1:"استشارات قانونية موثوقة، أينما كنت في العالم",hp:"منصة الحق تقدّم استشارات قانونية عن بُعد للأفراد والشركات بالعربية والإنجليزية والروسية. نراجع مستنداتك، ونشرح لك موقفك القانوني بوضوح، ونرسم معك الخطوات التالية.",
+p1:"العربية · English · Русский",p2:"عن بُعد لكل الدول",p3:"سرية تامة",
+sh:"خدماتنا",sl:"نغطي القضايا الأكثر شيوعًا للأفراد والشركات عبر الحدود. إن لم تجد حالتك هنا، راسلنا وسنخبرك إن كنا نستطيع المساعدة.",
+gh:"دليلك القانوني",gl:"اختر الوضع الأقرب لحالتك لترى ما الذي نراجعه عادةً، وما المستندات التي تُجهّزها قبل الاستشارة.",gn:"معلومات عامة للتوجيه فقط، وليست استشارة قانونية. القوانين تختلف من دولة لأخرى.",gw:"ما الذي نراجعه",gd:"جهّز قبل الاستشارة",
+hh:"كيف نعمل",hl:"التواصل كله يتم كتابيًا عبر البريد الإلكتروني أو تلجرام، فيبقى لديك سجل واضح لكل ما قيل.",
+fh:"أسئلة شائعة",ch:"احجز استشارتك",cl:"اكتب لنا بإيجاز عن حالتك، وسنرد عليك بالخطوات والتكلفة قبل البدء. نرد على جميع الرسائل بالعربية أو الإنجليزية أو الروسية.",
+em:"البريد التجاري",fn:"الاسم",fc:"الدولة",fe:"بريدك الإلكتروني أو يوزر تلجرام",fs:"نوع الاستشارة",fd:"صف حالتك باختصار",fb:"تجهيز الرسالة",
+o1:"رسالتك جاهزة. أرسلها إلى info@alhaq.com أو إلى تلجرام @AlHaqPlatform.",o2:"نسخ الرسالة",o3:"فتح البريد",ok:"تم النسخ",req:"يرجى تعبئة الاسم ووسيلة التواصل ووصف الحالة.",rights:"جميع الحقوق محفوظة",subj:"طلب استشارة – منصة الحق",
+svc:[["الإقامة والهجرة","تأشيرات العمل والدراسة والإقامة المؤقتة والدائمة، وحل مشكلات المخالفات والترحيل."],["الجنسية","شروط التجنّس، ترتيب المستندات، ومتابعة الطلبات والاعتراض على الرفض."],["الشركات والاستثمار","تأسيس الشركات والفروع، اختيار الهيكل المناسب، والتراخيص للمستثمرين الأجانب."],["العقود","صياغة العقود ومراجعتها قبل التوقيع، وكشف البنود الخطرة، بعدة لغات."],["النزاعات التجارية","تحصيل الديون، الإخلال بالعقود، والتفاوض والتسويات قبل المحكمة."],["العقارات","شراء وبيع العقارات خارج بلدك، فحص الملكية، والإيجارات والخلافات."],["الأحوال الشخصية","الزواج والطلاق والحضانة والنفقة والمواريث بين أكثر من دولة."],["القضايا الجنائية","فهم التهمة وحقوقك، والتوجيه في التعامل مع الجهات الرسمية."],["المستندات والجهات الرسمية","مراجعة الوثائق وتصديقها وترجمتها، والتواصل مع الجهات الحكومية."]],
+gs:[["أريد الانتقال للعيش أو العمل في بلد آخر",["نوع التأشيرة أو الإقامة الأنسب لهدفك","المدد والرسوم المتوقعة","الأخطاء الشائعة التي تؤدي للرفض"],["جواز السفر","عقد العمل أو القبول الدراسي إن وُجد","أي رفض سابق"]],["أقيم في الخارج ووضعي القانوني مهدد",["مدى صلاحية إقامتك الحالية","خياراتك لتسوية الوضع","المخاطر والمهل الزمنية"],["بطاقة الإقامة","أي إشعار أو مخالفة رسمية","تاريخ الدخول"]],["أريد تأسيس شركة أو الاستثمار",["الشكل القانوني الأنسب","المتطلبات والتراخيص","الضرائب والالتزامات الأساسية"],["خطة النشاط باختصار","بيانات الشركاء","الدولة المستهدفة"]],["لدي خلاف مع شركة أو شريك",["قوة موقفك وفق العقد","طرق التسوية قبل التقاضي","التكلفة والمدة المتوقعة"],["العقد","المراسلات","الفواتير وإثباتات الدفع"]],["قضية عائلية أو ميراث",["القانون الواجب التطبيق","الإجراءات في كل دولة","حماية حقوقك وحقوق الأطفال"],["عقد الزواج","شهادات الميلاد أو الوفاة","أي أحكام سابقة"]]],
+st:[["راسلنا","أرسل وصفًا موجزًا لحالتك عبر البريد أو تلجرام."],["تقييم أولي","نخبرك إن كانت الحالة ضمن اختصاصنا، ونوضح التكلفة والمدة."],["مراجعة المستندات","ترسل مستنداتك عبر البريد الإلكتروني فقط، ونراجعها قبل إبداء الرأي."],["الاستشارة والخطة","تحصل على رأي واضح: ما يسمح به القانون، المخاطر، والخطوات التالية."]],
+fq:[["هل تقدّمون استشارات لكل الدول؟","نعم، نستقبل الطلبات من أي مكان. وإن كانت حالتك تحتاج محاميًا مرخّصًا في بلد معيّن نوضح لك ذلك بصراحة."],["كيف تتم الاستشارة؟","عن بُعد وبشكل كتابي عبر البريد الإلكتروني info@alhaq.com أو تلجرام @AlHaqPlatform."],["كم تكلفة الاستشارة؟","تعتمد على نوع القضية وحجم المستندات. نرسل لك التكلفة بوضوح بعد التقييم الأولي وقبل أي التزام."],["هل معلوماتي سرية؟","نعم، نتعامل مع كل البيانات والمستندات بسرية تامة ولا نشاركها مع أي طرف دون موافقتك."],["بأي لغة يمكنني التواصل؟","العربية أو الإنجليزية أو الروسية."]]},
+en:{name:"Al-Haq Platform",n1:"Services",n2:"Your guide",n3:"How we work",n4:"FAQ",n5:"Contact",cta:"Book a consultation",tg:"Telegram channel",
+h1:"Trusted legal consultations, wherever you are in the world",hp:"Al-Haq Platform provides remote legal consultations for individuals and businesses in Arabic, English and Russian. We review your documents, explain your legal position clearly and map out the next steps with you.",
+p1:"العربية · English · Русский",p2:"Remote, every country",p3:"Strictly confidential",
+sh:"Our services",sl:"We cover the most common cross-border matters for individuals and companies. If your case isn't listed, write to us and we'll tell you whether we can help.",
+gh:"Your legal guide",gl:"Pick the situation closest to yours to see what we usually review and which documents to prepare before the consultation.",gn:"General guidance only, not legal advice. Laws differ from country to country.",gw:"What we review",gd:"Prepare beforehand",
+hh:"How we work",hl:"All communication is in writing by email or Telegram, so you keep a clear record of everything said.",
+fh:"Frequently asked questions",ch:"Book your consultation",cl:"Tell us briefly about your case and we'll reply with the steps and cost before anything starts. We answer in Arabic, English or Russian.",
+em:"Business email",fn:"Name",fc:"Country",fe:"Your email or Telegram username",fs:"Consultation type",fd:"Describe your case briefly",fb:"Prepare message",
+o1:"Your message is ready. Send it to info@alhaq.com or to Telegram @AlHaqPlatform.",o2:"Copy message",o3:"Open email",ok:"Copied",req:"Please fill in your name, contact and case description.",rights:"All rights reserved",subj:"Consultation request – Al-Haq Platform",
+svc:[["Residency and immigration","Work, study, temporary and permanent residence visas, plus violations and deportation issues."],["Citizenship","Naturalisation requirements, preparing documents, following up and appealing refusals."],["Companies and investment","Setting up companies and branches, choosing the right structure, licences for foreign investors."],["Contracts","Drafting and reviewing contracts before you sign, spotting risky clauses, in several languages."],["Commercial disputes","Debt recovery, breach of contract, negotiation and settlement before court."],["Real estate","Buying and selling property abroad, title checks, leases and disputes."],["Family matters","Marriage, divorce, custody, maintenance and inheritance across countries."],["Criminal matters","Understanding the charge and your rights, and guidance in dealing with authorities."],["Documents and authorities","Reviewing, legalising and translating documents, and liaising with government bodies."]],
+gs:[["I want to move abroad to live or work",["The visa or residence type that fits your goal","Expected timelines and fees","Common mistakes that lead to refusal"],["Passport","Job offer or study admission, if any","Any previous refusal"]],["I live abroad and my status is at risk",["Whether your current permit is still valid","Your options to regularise","Risks and deadlines"],["Residence card","Any official notice or violation","Date of entry"]],["I want to set up a company or invest",["The best legal form","Requirements and licences","Basic tax and obligations"],["Short business outline","Partners' details","Target country"]],["I have a dispute with a company or partner",["How strong your position is under the contract","Ways to settle before court","Expected cost and duration"],["The contract","Correspondence","Invoices and proof of payment"]],["A family or inheritance matter",["Which law applies","Procedures in each country","Protecting your and your children's rights"],["Marriage contract","Birth or death certificates","Any previous rulings"]]],
+st:[["Write to us","Send a short description of your case by email or Telegram."],["Initial assessment","We tell you whether it's within our scope and explain the cost and timeline."],["Document review","You send documents by email only, and we review them before giving an opinion."],["Consultation and plan","You get a clear answer: what the law allows, the risks and the next steps."]],
+fq:[["Do you advise clients in every country?","Yes, we accept requests from anywhere. If your case needs a lawyer licensed in a particular country, we'll tell you plainly."],["How does the consultation work?","Remotely and in writing, by email at info@alhaq.com or Telegram @AlHaqPlatform."],["How much does a consultation cost?","It depends on the type of case and the volume of documents. We send you a clear price after the initial assessment, before any commitment."],["Is my information confidential?","Yes. All data and documents are handled in strict confidence and never shared without your consent."],["Which languages can I use?","Arabic, English or Russian."]]},
+ru:{name:"Платформа Аль-Хакк",n1:"Услуги",n2:"Навигатор",n3:"Как мы работаем",n4:"Вопросы",n5:"Контакты",cta:"Записаться",tg:"Telegram-канал",
+h1:"Надёжные юридические консультации — где бы вы ни находились",hp:"Платформа Аль-Хакк проводит дистанционные юридические консультации для частных лиц и бизнеса на арабском, английском и русском языках. Мы изучаем ваши документы, понятно объясняем вашу правовую позицию и вместе с вами планируем дальнейшие шаги.",
+p1:"العربية · English · Русский",p2:"Дистанционно, любая страна",p3:"Полная конфиденциальность",
+sh:"Наши услуги",sl:"Мы работаем с самыми частыми международными вопросами частных лиц и компаний. Если вашей ситуации нет в списке, напишите нам — мы скажем, сможем ли помочь.",
+gh:"Ваш правовой навигатор",gl:"Выберите ситуацию, похожую на вашу, чтобы увидеть, что мы обычно проверяем и какие документы подготовить заранее.",gn:"Общая информация, а не юридическая консультация. Законы разных стран различаются.",gw:"Что мы проверяем",gd:"Подготовьте заранее",
+hh:"Как мы работаем",hl:"Всё общение ведётся письменно по электронной почте или в Telegram, поэтому у вас остаётся чёткая запись всего сказанного.",
+fh:"Частые вопросы",ch:"Записаться на консультацию",cl:"Кратко опишите вашу ситуацию — мы ответим с этапами работы и стоимостью до начала. Отвечаем на арабском, английском или русском.",
+em:"Деловая почта",fn:"Имя",fc:"Страна",fe:"Ваш email или Telegram",fs:"Тип консультации",fd:"Кратко опишите ситуацию",fb:"Подготовить сообщение",
+o1:"Сообщение готово. Отправьте его на info@alhaq.com или в Telegram @AlHaqPlatform.",o2:"Скопировать",o3:"Открыть почту",ok:"Скопировано",req:"Пожалуйста, укажите имя, контакт и описание ситуации.",rights:"Все права защищены",subj:"Запрос консультации – Платформа Аль-Хакк",
+svc:[["ВНЖ и миграция","Рабочие и учебные визы, временное и постоянное проживание, нарушения и депортация."],["Гражданство","Условия получения, подготовка документов, сопровождение и обжалование отказов."],["Компании и инвестиции","Регистрация компаний и филиалов, выбор структуры, лицензии для иностранных инвесторов."],["Договоры","Составление и проверка договоров до подписания, выявление рисков, на нескольких языках."],["Коммерческие споры","Взыскание долгов, нарушение договоров, переговоры и досудебное урегулирование."],["Недвижимость","Покупка и продажа недвижимости за рубежом, проверка прав, аренда и споры."],["Семейные дела","Брак, развод, опека, алименты и наследство между странами."],["Уголовные дела","Разъяснение обвинения и ваших прав, помощь во взаимодействии с органами."],["Документы и госорганы","Проверка, легализация и перевод документов, взаимодействие с госорганами."]],
+gs:[["Хочу переехать за границу для жизни или работы",["Подходящий тип визы или ВНЖ","Ожидаемые сроки и пошлины","Типичные ошибки, ведущие к отказу"],["Паспорт","Приглашение на работу или учёбу","Предыдущие отказы"]],["Живу за границей, мой статус под угрозой",["Действительность текущего разрешения","Варианты легализации","Риски и сроки"],["Карта ВНЖ","Официальные уведомления или нарушения","Дата въезда"]],["Хочу открыть компанию или инвестировать",["Оптимальная правовая форма","Требования и лицензии","Основные налоги и обязательства"],["Краткое описание бизнеса","Данные партнёров","Страна"]],["Спор с компанией или партнёром",["Сила вашей позиции по договору","Досудебное урегулирование","Ожидаемые затраты и сроки"],["Договор","Переписка","Счета и подтверждения оплаты"]],["Семейный или наследственный вопрос",["Применимое право","Процедуры в каждой стране","Защита ваших прав и прав детей"],["Брачный договор","Свидетельства о рождении или смерти","Прежние решения суда"]]],
+st:[["Напишите нам","Отправьте краткое описание ситуации по почте или в Telegram."],["Первичная оценка","Сообщим, входит ли вопрос в нашу компетенцию, и назовём стоимость и сроки."],["Изучение документов","Документы присылаются только по электронной почте; мы изучаем их до заключения."],["Консультация и план","Вы получаете ясный ответ: что позволяет закон, риски и следующие шаги."]],
+fq:[["Вы консультируете по всем странам?","Да, мы принимаем запросы из любой точки мира. Если нужен юрист с лицензией в конкретной стране, мы прямо об этом скажем."],["Как проходит консультация?","Дистанционно и письменно: по почте info@alhaq.com или в Telegram @AlHaqPlatform."],["Сколько стоит консультация?","Зависит от типа дела и объёма документов. Точную стоимость сообщаем после первичной оценки, до каких-либо обязательств."],["Мои данные конфиденциальны?","Да. Все данные и документы обрабатываются строго конфиденциально и не передаются без вашего согласия."],["На каком языке можно общаться?","На арабском, английском или русском."]]}
+};
+const IC=['<path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/><circle cx="12" cy="12" r="9"/>','<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>','<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18"/>','<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>','<path d="M12 4v16M5 8h14M7 8l-3 7h6zM17 8l-3 7h6z"/>','<path d="M3 11 12 4l9 7M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>','<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M13 20c0-2.5 2-4 4-4s4 1.5 4 4"/>','<path d="M12 3v18M6 21h12"/><path d="M5 7h14"/><path d="m5 7-2 6a3 3 0 0 0 4 0zM19 7l-2 6a3 3 0 0 0 4 0z"/>','<path d="M4 21V9l8-5 8 5v12"/><path d="M4 21h16M8 21v-7M12 21v-7M16 21v-7"/>'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L="ar",G=0;
+const $=id=>document.getElementById(id);
+
+function guide(){
+  const g=T[L].gs[G];
+  $("res").innerHTML=`<h3>${esc(g[0])}</h3><h4>${esc(T[L].gw)}</h4><ul>${g[1].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h4>${esc(T[L].gd)}</h4><ul>${g[2].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p style="margin:20px 0 0"><a class="btn p" href="#contact">${esc(T[L].cta)}</a></p>`;
+  for(const [i,b] of [...$("opts").children].entries())b.setAttribute("aria-pressed",i===G);
+}
+function setLang(l){
+  L=l;const t=T[l];
+  document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  document.title=t.name;
+  for(const e of document.querySelectorAll("[data-i]"))if(typeof t[e.dataset.i]==="string")e.textContent=t[e.dataset.i];
+  for(const b of document.querySelectorAll(".langs button"))b.setAttribute("aria-pressed",b.dataset.l===l);
+  $("svc").innerHTML=t.svc.map((s,i)=>`<article><svg viewBox="0 0 24 24">${IC[i]}</svg><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></article>`).join("");
+  $("opts").innerHTML=t.gs.map((g,i)=>`<button type="button" data-g="${i}">${esc(g[0])}</button>`).join("");
+  $("steps").innerHTML=t.st.map(s=>`<div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join("");
+  $("faqs").innerHTML=t.fq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+  const sel=$("f4"),v=sel.selectedIndex;
+  sel.innerHTML=t.svc.map(s=>`<option>${esc(s[0])}</option>`).join("");
+  if(v>=0)sel.selectedIndex=v;
+  guide();
+  $("out").style.display="none";$("err").textContent="";
+  try{localStorage.setItem("alhaq-lang",l)}catch(e){}
+}
+document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setLang(b.dataset.l)});
+$("opts").addEventListener("click",e=>{const b=e.target.closest("button");if(b){G=+b.dataset.g;guide()}});
+$("fm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=["f1","f2","f3","f5"].map(i=>$(i).value.trim());
+  if(!v[0]||!v[2]||!v[3]){$("err").textContent=T[L].req;return}
+  $("err").textContent="";
+  const t=T[L];
+  const body=`${t.fn}: ${v[0]}\n${t.fc}: ${v[1]||"-"}\n${t.fe}: ${v[2]}\n${t.fs}: ${$("f4").value}\n\n${t.fd}:\n${v[3]}`;
+  $("msg").textContent=body;
+  $("ml").href=`mailto:info@alhaq.com?subject=${encodeURIComponent(t.subj)}&body=${encodeURIComponent(body)}`;
+  $("out").style.display="block";
+});
+$("cp").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText($("msg").textContent);$("cp").textContent=T[L].ok;setTimeout(()=>$("cp").textContent=T[L].o2,1800)}catch(e){}
+});
+let saved="ar";try{saved=localStorage.getItem("alhaq-lang")||"ar"}catch(e){}
+setLang(T[saved]?saved:"ar");
+}
+</script>
+</body>
+</html>
